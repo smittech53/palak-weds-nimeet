@@ -1,0 +1,8 @@
+{
+  "name": "Aryan & Zayn — Wedding Invitation",
+  "description": "Interactive digital wedding invitation featuring botanical opening doors, silk curtain reveal, scratch-to-reveal wedding date heart, live countdown, program timeline, venue map, and RSVP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
