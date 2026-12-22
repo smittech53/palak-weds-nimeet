@@ -1,6 +1,7 @@
 import React from 'react';
 import { WEDDING_CONFIG } from '../config/weddingConfig';
 import { DiamondDivider } from './RoyalOrnaments';
+import vmpLogoTransparent from '../assets/images/vmp_logo_transparent.png';
 
 export const VelvetEnvelopeRsvp: React.FC = () => {
   const { warmWishes } = WEDDING_CONFIG;
@@ -34,31 +35,27 @@ export const VelvetEnvelopeRsvp: React.FC = () => {
           {warmWishes.awaitingToWelcome}
         </p>
 
-        {/* Family Crest / VMP Emblem Framed in Royal Burgundy & Antique Gold */}
-        <div className="mt-6 flex flex-col items-center">
-          <div className="inline-block rounded-xl border border-[#C69C53]/70 bg-gradient-to-b from-[#3A0714] via-[#1C0308] to-[#0B0103] p-1.5 shadow-[0_14px_32px_rgba(52,8,18,0.22)]">
-            <div className="rounded-lg border border-[#E6C987]/40 bg-black px-5 py-3.5">
-              <img
-                src="/assets/aistudio/1000223307_97907bac.jpg"
-                alt="VMP Any Time New Collection"
-                loading="lazy"
-                referrerPolicy="no-referrer"
-                className="mx-auto h-auto w-[178px] max-w-full object-contain sm:w-[196px]"
-              />
-            </div>
-          </div>
+        {/* Small Transparent Family VMP Emblem directly on Warm Cream Parchment */}
+        <div className="mt-5 flex flex-col items-center">
+          <img
+            src={vmpLogoTransparent}
+            alt="VMP Any Time New Collection"
+            loading="lazy"
+            referrerPolicy="no-referrer"
+            className="mx-auto h-auto w-[104px] max-w-full object-contain sm:w-[116px]"
+          />
         </div>
       </section>
 
-      {/* Sleek Black Business Copyright Footer (padded below to stay clear of persistent KEEP SCROLLING button) */}
-      <footer className="border-t border-[#D7B26B]/35 bg-[#0A0909] px-6 pt-5 pb-24 text-center">
-        <p className="font-royal-display text-[10px] font-medium tracking-[0.18em] text-[#CFC4B2] uppercase sm:text-[10.5px]">
+      {/* Clean Transparent Business Copyright Footer (padded below to stay clear of persistent KEEP SCROLLING button) */}
+      <footer className="mx-7 border-t border-[#C69C53]/35 bg-transparent pt-4 pb-24 text-center">
+        <p className="font-royal-display text-[10px] font-medium tracking-[0.18em] text-[#7A5640] uppercase sm:text-[10.5px]">
           &copy; {currentYear}{' '}
           <a
             href="https://mangalpixel.ai.studio/"
             target="_blank"
             rel="noopener noreferrer"
-            className="font-semibold text-[#E6C987] underline decoration-[#E6C987]/50 underline-offset-4 transition-colors hover:text-[#FFF3CF] hover:decoration-[#FFF3CF]"
+            className="font-semibold text-[#520D1D] underline decoration-[#A67936]/65 underline-offset-4 transition-colors hover:text-[#9A6F30] hover:decoration-[#9A6F30]"
           >
             Mangal Pixel
           </a>

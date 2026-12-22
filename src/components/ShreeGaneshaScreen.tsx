@@ -256,14 +256,14 @@ export const ShreeGaneshaScreen: React.FC<ShreeGaneshaScreenProps> = ({
           )}
         </button>
 
-        {/* 1. Top Auspicious Hindi Header (shrink-0) */}
+        {/* 1. Top Auspicious Hindi Header (positioned comfortably inside the wider arch curve) */}
         <motion.div
           initial={{ opacity: 0, y: -8 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.7 }}
-          className="relative z-10 flex shrink-0 flex-col items-center pt-2"
+          className="relative z-10 flex shrink-0 flex-col items-center pt-12 sm:pt-14"
         >
-          <p className="px-12 font-devanagari text-[clamp(17px,4.5vw,22px)] font-medium tracking-[0.06em] text-[#E6C987]">
+          <p className="px-10 font-devanagari text-[clamp(16px,4.2vw,20px)] font-medium tracking-[0.05em] whitespace-nowrap text-[#E6C987]">
             {ganeshaStuti.headingDevanagari}
           </p>
           <DiamondDivider withLines light className="mt-1.5" />

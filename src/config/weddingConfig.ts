@@ -146,7 +146,7 @@ export const WEDDING_CONFIG = {
   },
 
   invocations: {
-    line1: '॥ श्री गणेशाय नमः ॥',
+    line1: '॥ श्री मेमाई माताजी नमः ॥',
     line2: '॥ श्री महावीराय नमः ॥',
   },
 
@@ -338,7 +338,7 @@ export const WEDDING_CONFIG = {
       dayLabel: 'DAY 01 · WEDNESDAY, 27 JAN',
       tagline: 'Henna, music & afternoon joy',
       mensWardrobe: 'All Green Color',
-      mensNote: 'Emerald, sage or olive kurta & jacket',
+      mensNote: 'Emerald, sage or olive silk kurta',
       ladiesWardrobe: 'All Green Color',
       ladiesNote: 'Lush green lehenga, saree or anarkali',
       swatches: [

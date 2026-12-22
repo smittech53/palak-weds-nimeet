@@ -4,7 +4,7 @@ import { ChevronLeft, ChevronRight } from 'lucide-react';
 import { WEDDING_CONFIG, WeddingFunctionId } from '../config/weddingConfig';
 import { DiamondDivider, TornPaperEdge } from './RoyalOrnaments';
 
-import mehndiCouture from '../assets/images/dresscode_mehndi_green_1797665922970.jpg';
+import mehndiCouture from '../assets/images/dresscode_mehndi_kurta_1797952355651.jpg';
 import carnivalCouture from '../assets/images/dresscode_carnival_models_1797865972979.jpg';
 import bollywoodCouture from '../assets/images/dresscode_galaxy_models_1797865974656.jpg';
 import mandapCouture from '../assets/images/dresscode_muhrat_models_1797865977129.jpg';
