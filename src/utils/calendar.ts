@@ -25,7 +25,7 @@ export function downloadWeddingCalendarIcs(): void {
     `DTEND:${dtEnd}`,
     `SUMMARY:Wedding of ${couple.combined}`,
     `LOCATION:${venue.shortLocation}`,
-    `DESCRIPTION:Together with our families, we invite you to celebrate the wedding of ${couple.combined} on ${dates.displayLong}. Mehndi (27 Jan), Carnival & Galaxy Night (28 Jan) at Seasons Hotel, Rajkot. Mandap Muhrat & Wedding (29 Jan) at Rajking Party Lawns, Rajkot.`,
+    `DESCRIPTION:Together with our families, we invite you to celebrate the wedding of ${couple.combined} on ${dates.displayLong}. Mehndi (27 Jan, 5:00 PM), Carnival (28 Jan, 9:00 AM) & Galaxy Night (28 Jan, 6:30 PM) at Seasons Hotel, Rajkot. Mandap Muhrat (29 Jan, 8:30 AM) & Wedding - Baraat Agman (6:00 PM) & Hastmelap (9:45 PM) at Rajking Party Lawns, Rajkot.`,
     'END:VEVENT',
     'END:VCALENDAR',
   ];

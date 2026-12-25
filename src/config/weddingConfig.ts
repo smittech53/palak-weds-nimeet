@@ -159,7 +159,7 @@ export const WEDDING_CONFIG = {
     weddingDayOfWeek: 'FRIDAY',
     weddingVenueShort: 'Rajking Party Lawns, Rajkot',
     weddingIsoStart: '2027-01-29T09:30:00+05:30',
-    isoStart: '2027-01-27T11:00:00+05:30',
+    isoStart: '2027-01-27T17:00:00+05:30',
     isoEnd: '2027-01-29T23:30:00+05:30',
     // Fallback countdown if device clock is beyond January 2027
     fallbackCountdownSeconds: 41 * 86400 + 11 * 3600 + 18 * 60 + 10,

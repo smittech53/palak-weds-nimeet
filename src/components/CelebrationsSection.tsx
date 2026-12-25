@@ -228,15 +228,15 @@ const CelebrationRoyalCard: React.FC<CelebrationRoyalCardProps> = ({
                       {slot.label}
                     </span>
                     <span
-                      className={`inline-flex items-center gap-1 font-royal-serif text-[15px] font-semibold whitespace-nowrap ${
+                      className={`inline-flex items-center gap-1.5 font-royal-sans text-[12.5px] font-semibold tracking-[0.03em] tabular-nums whitespace-nowrap sm:text-[13px] ${
                         isBurgundy ? 'text-[#FAF1E0]' : 'text-[#4E1A1E]'
                       }`}
                     >
                       <Clock
-                        className={`h-3 w-3 shrink-0 ${
+                        className={`h-3.5 w-3.5 shrink-0 ${
                           isBurgundy ? 'text-[#E6C987]' : 'text-[#A67936]'
                         }`}
-                        strokeWidth={1.7}
+                        strokeWidth={2}
                       />
                       <span>{slot.time}</span>
                     </span>
@@ -245,7 +245,7 @@ const CelebrationRoyalCard: React.FC<CelebrationRoyalCardProps> = ({
               </div>
             ) : (
               <p
-                className={`inline-flex items-center gap-1.5 font-royal-serif text-[16px] font-semibold leading-snug ${
+                className={`inline-flex items-center gap-1.5 font-royal-sans text-[13.5px] font-semibold tracking-[0.04em] tabular-nums leading-snug sm:text-[14px] ${
                   isBurgundy ? 'text-[#FAF1E0]' : 'text-[#4E1A1E]'
                 }`}
               >
@@ -253,7 +253,7 @@ const CelebrationRoyalCard: React.FC<CelebrationRoyalCardProps> = ({
                   className={`h-3.5 w-3.5 shrink-0 ${
                     isBurgundy ? 'text-[#E6C987]' : 'text-[#A67936]'
                   }`}
-                  strokeWidth={1.7}
+                  strokeWidth={2}
                 />
                 <span>
                   {event.shortDate} · {event.time}
