@@ -63,8 +63,14 @@ export const WEDDING_CONFIG = {
     bride: 'Palak',
     groom: 'Nimeet',
     groomShort: 'Nimeet',
+    slug: 'palak-nimeet',
     monogram: 'PN',
     combined: 'Palak & Nimeet',
+  },
+
+  branding: {
+    name: 'Mangal Pixel',
+    url: 'https://mangalpixel.ai.studio/',
   },
 
   assets: {
@@ -74,6 +80,7 @@ export const WEDDING_CONFIG = {
     themeMusicMp3Src: '/assets/aistudio/theme_wedding.mp3',
     themeMusicSrc: '/assets/aistudio/theme_c6a87cc0.m4a',
     heroCouplePhoto: '/assets/aistudio/unnamed_d97594ef.jpg',
+    ogCoupleImage: '/assets/aistudio/IMG_5218_5921051e.JPEG',
     butterflyMedallions: [
       {
         id: 'butterfly-1',
