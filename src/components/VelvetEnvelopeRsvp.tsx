@@ -1,31 +1,11 @@
-import React, { useState } from 'react';
-import { Check, Copy, Share2 } from 'lucide-react';
+import React from 'react';
 import { WEDDING_CONFIG } from '../config/weddingConfig';
-import { buildWhatsAppShareUrl } from '../config/weddingMetadata';
 import { DiamondDivider } from './RoyalOrnaments';
 import vmpLogoTransparent from '../assets/images/vmp_logo_transparent.png';
 
 export const VelvetEnvelopeRsvp: React.FC = () => {
   const { warmWishes } = WEDDING_CONFIG;
   const currentYear = new Date().getFullYear();
-  const [copied, setCopied] = useState(false);
-
-  const shareUrl =
-    typeof window !== 'undefined'
-      ? `${window.location.origin}${window.location.pathname}`
-      : '';
-  const whatsappHref = buildWhatsAppShareUrl(shareUrl);
-
-  const handleCopyLink = async () => {
-    if (!shareUrl) return;
-    try {
-      await navigator.clipboard.writeText(shareUrl);
-      setCopied(true);
-      window.setTimeout(() => setCopied(false), 2600);
-    } catch {
-      // Clipboard API unavailable in restricted context
-    }
-  };
 
   return (
     <div id="warm-wishes" className="relative w-full">
@@ -54,37 +34,6 @@ export const VelvetEnvelopeRsvp: React.FC = () => {
         <p className="mt-2 font-royal-serif text-[28px] font-normal text-[#6B3B31]">
           {warmWishes.awaitingToWelcome}
         </p>
-
-        {/* Share Wedding Invitation on WhatsApp & Copy Link */}
-        <div className="mt-6 flex flex-wrap items-center justify-center gap-2.5">
-          <a
-            href={whatsappHref}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex min-h-[40px] items-center justify-center gap-2 rounded-full border border-[#B98B42] bg-[#520D1D] px-5 py-2 font-royal-display text-[10px] font-semibold tracking-[0.18em] text-[#FAF1E0] uppercase shadow-[0_6px_16px_rgba(52,8,18,0.2)] transition-colors hover:bg-[#3B0613] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A67936]"
-          >
-            <Share2 className="h-3.5 w-3.5 text-[#E6C987]" strokeWidth={1.9} />
-            <span>SHARE ON WHATSAPP</span>
-          </a>
-
-          <button
-            type="button"
-            onClick={handleCopyLink}
-            className="inline-flex min-h-[40px] items-center justify-center gap-1.5 rounded-full border border-[#C69C53]/80 bg-[#FAF2E2] px-4 py-2 font-royal-display text-[10px] font-semibold tracking-[0.16em] text-[#520D1D] uppercase transition-colors hover:bg-[#F2E2C4] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#A67936]"
-          >
-            {copied ? (
-              <>
-                <Check className="h-3.5 w-3.5 text-[#520D1D]" strokeWidth={2.1} />
-                <span>LINK COPIED</span>
-              </>
-            ) : (
-              <>
-                <Copy className="h-3.5 w-3.5 text-[#9A6F30]" strokeWidth={1.9} />
-                <span>COPY LINK</span>
-              </>
-            )}
-          </button>
-        </div>
 
         {/* Small Transparent Family VMP Emblem directly on Warm Cream Parchment */}
         <div className="mt-6 flex flex-col items-center">
